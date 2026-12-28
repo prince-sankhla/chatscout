@@ -61,7 +61,7 @@ export async function DiscoveryHome({ searchTerm = "" }: { searchTerm?: string }
               </div>
               <div className="launch-owner-flow" aria-label="Live community count">
                 <strong>{compactCount(publishedCount)} communities</strong>
-                <span>currently discoverable across 4 platforms</span>
+                <span>published across 4 platforms</span>
                 <Link href="/search">Browse all <Icon name="arrow" size={13} /></Link>
               </div>
               <div className="neon-popular"><span>Explore:</span>{topics.map((topic) => <Link href={"/search?q=" + encodeURIComponent(topic)} key={topic}>{topic}</Link>)}</div>
