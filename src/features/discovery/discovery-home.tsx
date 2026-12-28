@@ -60,7 +60,7 @@ export async function DiscoveryHome({ searchTerm = "" }: { searchTerm?: string }
                 <Link className="hero-action" href="/for-admins">For Community Owners <Icon name="arrow" size={14} /></Link>
               </div>
               <div className="launch-owner-flow" aria-label="Live community count">
-                <strong>{compactCount(publishedCount)} quality-checked communities</strong>
+                <strong>{compactCount(publishedCount)} communities</strong>
                 <span>currently discoverable across 4 platforms</span>
                 <Link href="/search">Browse all <Icon name="arrow" size={13} /></Link>
               </div>
